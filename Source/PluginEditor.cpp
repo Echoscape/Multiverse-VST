@@ -220,7 +220,7 @@ void PedalView::showEffectMenu() {
         if (imported.getNumItems() > 0) sub.addSubMenu("Imported", imported);
         if (count) menu.addSubMenu(mvui::categoryName(c) + "  (" + juce::String(count) + ")", sub);
     }
-    menu.showMenuAsync(juce::PopupMenu::Options().withTargetComponent(this).withMinimumItemHeight(34), [this](int r) {
+    menu.showMenuAsync(juce::PopupMenu::Options().withTargetComponent(this).withStandardItemHeight(34), [this](int r) {
         if (r > 0) { proc.selectEffect(slot, r - 1); refresh(); if (onFocus) onFocus(slot); }
     });
 }
@@ -396,7 +396,7 @@ void MultiverseEditor::showPatchMenu() {
     juce::PopupMenu m;
     m.addSectionHeader("FACTORY PATCHES");
     for (int i = 0; i < proc.getNumPrograms(); ++i) m.addItem(i + 1, juce::String(i + 1).paddedLeft('0', 2) + "  " + proc.getProgramName(i), true, i == proc.getCurrentProgram());
-    m.showMenuAsync(juce::PopupMenu::Options().withTargetScreenArea(localAreaToGlobal(patchLcdArea)).withMinimumItemHeight(34), [this](int r) {
+    m.showMenuAsync(juce::PopupMenu::Options().withTargetScreenArea(localAreaToGlobal(patchLcdArea)).withStandardItemHeight(34), [this](int r) {
         if (r > 0) { proc.loadFactoryPatch(r - 1); for (auto& p : pedals) p->refresh(); if (detail->isVisible()) detail->setSlot(detail->getSlot()); repaint(); }
     });
 }

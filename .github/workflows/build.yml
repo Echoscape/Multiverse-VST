@@ -1,0 +1,50 @@
+# Builds Multiverse for Windows (VST3 + CLAP) on every push.
+# Push a tag like v1.0.0 to also create a GitHub Release with the zips attached.
+name: Build Multiverse
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        run: cmake -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build plugin
+        run: cmake --build build --config Release --parallel
+
+      - name: DSP tests
+        run: |
+          cmake --build build --config Release --target multiverse_engine_test
+          ./build/Release/multiverse_engine_test.exe
+
+      - name: Package zips
+        shell: pwsh
+        run: |
+          $ver = if ($env:GITHUB_REF -like 'refs/tags/*') { $env:GITHUB_REF_NAME } else { "dev" }
+          New-Item -ItemType Directory -Force dist | Out-Null
+          $vst3 = Get-ChildItem -Recurse build -Filter "Multiverse.vst3" -Directory | Select-Object -First 1
+          $clap = Get-ChildItem -Recurse build -Filter "Multiverse.clap" -File | Select-Object -First 1
+          Compress-Archive -Path $vst3.FullName, README.md -DestinationPath "dist/Multiverse-$ver-Windows-VST3.zip"
+          Compress-Archive -Path $clap.FullName, README.md -DestinationPath "dist/Multiverse-$ver-Windows-CLAP.zip"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Multiverse-Windows
+          path: dist/*.zip
+
+      - name: Attach to release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.zip

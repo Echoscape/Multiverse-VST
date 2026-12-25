@@ -1,0 +1,392 @@
+{
+ "kit": {
+  "theme": "cyan",
+  "accent": "ff38f0ff"
+ },
+ "qlinkGroups": "rows",
+ "pages": [
+  {
+   "name": "PEDAL 1",
+   "controls": [
+    {
+     "param": "P1 On",
+     "widget": "switch"
+    },
+    {
+     "param": "P1 Effect",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "P1 Knob 1",
+     "widget": "knob"
+    },
+    {
+     "param": "P1 Knob 2",
+     "widget": "knob"
+    },
+    {
+     "param": "P1 Knob 3",
+     "widget": "knob"
+    },
+    {
+     "param": "P1 Knob 4",
+     "widget": "knob"
+    },
+    {
+     "param": "P1 Knob 5",
+     "widget": "knob"
+    },
+    {
+     "param": "P1 Knob 6",
+     "widget": "knob"
+    },
+    {
+     "param": "P1 Knob 7",
+     "widget": "knob"
+    },
+    {
+     "param": "P1 Knob 8",
+     "widget": "knob"
+    },
+    {
+     "param": "P1 Knob 9",
+     "widget": "knob"
+    },
+    {
+     "param": "P1 Knob 10",
+     "widget": "knob"
+    },
+    {
+     "param": "P1 Knob 11",
+     "widget": "knob"
+    },
+    {
+     "param": "P1 Knob 12",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "PEDAL 2",
+   "controls": [
+    {
+     "param": "P2 On",
+     "widget": "switch"
+    },
+    {
+     "param": "P2 Effect",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "P2 Knob 1",
+     "widget": "knob"
+    },
+    {
+     "param": "P2 Knob 2",
+     "widget": "knob"
+    },
+    {
+     "param": "P2 Knob 3",
+     "widget": "knob"
+    },
+    {
+     "param": "P2 Knob 4",
+     "widget": "knob"
+    },
+    {
+     "param": "P2 Knob 5",
+     "widget": "knob"
+    },
+    {
+     "param": "P2 Knob 6",
+     "widget": "knob"
+    },
+    {
+     "param": "P2 Knob 7",
+     "widget": "knob"
+    },
+    {
+     "param": "P2 Knob 8",
+     "widget": "knob"
+    },
+    {
+     "param": "P2 Knob 9",
+     "widget": "knob"
+    },
+    {
+     "param": "P2 Knob 10",
+     "widget": "knob"
+    },
+    {
+     "param": "P2 Knob 11",
+     "widget": "knob"
+    },
+    {
+     "param": "P2 Knob 12",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "PEDAL 3",
+   "controls": [
+    {
+     "param": "P3 On",
+     "widget": "switch"
+    },
+    {
+     "param": "P3 Effect",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "P3 Knob 1",
+     "widget": "knob"
+    },
+    {
+     "param": "P3 Knob 2",
+     "widget": "knob"
+    },
+    {
+     "param": "P3 Knob 3",
+     "widget": "knob"
+    },
+    {
+     "param": "P3 Knob 4",
+     "widget": "knob"
+    },
+    {
+     "param": "P3 Knob 5",
+     "widget": "knob"
+    },
+    {
+     "param": "P3 Knob 6",
+     "widget": "knob"
+    },
+    {
+     "param": "P3 Knob 7",
+     "widget": "knob"
+    },
+    {
+     "param": "P3 Knob 8",
+     "widget": "knob"
+    },
+    {
+     "param": "P3 Knob 9",
+     "widget": "knob"
+    },
+    {
+     "param": "P3 Knob 10",
+     "widget": "knob"
+    },
+    {
+     "param": "P3 Knob 11",
+     "widget": "knob"
+    },
+    {
+     "param": "P3 Knob 12",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "PEDAL 4",
+   "controls": [
+    {
+     "param": "P4 On",
+     "widget": "switch"
+    },
+    {
+     "param": "P4 Effect",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "P4 Knob 1",
+     "widget": "knob"
+    },
+    {
+     "param": "P4 Knob 2",
+     "widget": "knob"
+    },
+    {
+     "param": "P4 Knob 3",
+     "widget": "knob"
+    },
+    {
+     "param": "P4 Knob 4",
+     "widget": "knob"
+    },
+    {
+     "param": "P4 Knob 5",
+     "widget": "knob"
+    },
+    {
+     "param": "P4 Knob 6",
+     "widget": "knob"
+    },
+    {
+     "param": "P4 Knob 7",
+     "widget": "knob"
+    },
+    {
+     "param": "P4 Knob 8",
+     "widget": "knob"
+    },
+    {
+     "param": "P4 Knob 9",
+     "widget": "knob"
+    },
+    {
+     "param": "P4 Knob 10",
+     "widget": "knob"
+    },
+    {
+     "param": "P4 Knob 11",
+     "widget": "knob"
+    },
+    {
+     "param": "P4 Knob 12",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "PEDAL 5",
+   "controls": [
+    {
+     "param": "P5 On",
+     "widget": "switch"
+    },
+    {
+     "param": "P5 Effect",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "P5 Knob 1",
+     "widget": "knob"
+    },
+    {
+     "param": "P5 Knob 2",
+     "widget": "knob"
+    },
+    {
+     "param": "P5 Knob 3",
+     "widget": "knob"
+    },
+    {
+     "param": "P5 Knob 4",
+     "widget": "knob"
+    },
+    {
+     "param": "P5 Knob 5",
+     "widget": "knob"
+    },
+    {
+     "param": "P5 Knob 6",
+     "widget": "knob"
+    },
+    {
+     "param": "P5 Knob 7",
+     "widget": "knob"
+    },
+    {
+     "param": "P5 Knob 8",
+     "widget": "knob"
+    },
+    {
+     "param": "P5 Knob 9",
+     "widget": "knob"
+    },
+    {
+     "param": "P5 Knob 10",
+     "widget": "knob"
+    },
+    {
+     "param": "P5 Knob 11",
+     "widget": "knob"
+    },
+    {
+     "param": "P5 Knob 12",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "PEDAL 6",
+   "controls": [
+    {
+     "param": "P6 On",
+     "widget": "switch"
+    },
+    {
+     "param": "P6 Effect",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "P6 Knob 1",
+     "widget": "knob"
+    },
+    {
+     "param": "P6 Knob 2",
+     "widget": "knob"
+    },
+    {
+     "param": "P6 Knob 3",
+     "widget": "knob"
+    },
+    {
+     "param": "P6 Knob 4",
+     "widget": "knob"
+    },
+    {
+     "param": "P6 Knob 5",
+     "widget": "knob"
+    },
+    {
+     "param": "P6 Knob 6",
+     "widget": "knob"
+    },
+    {
+     "param": "P6 Knob 7",
+     "widget": "knob"
+    },
+    {
+     "param": "P6 Knob 8",
+     "widget": "knob"
+    },
+    {
+     "param": "P6 Knob 9",
+     "widget": "knob"
+    },
+    {
+     "param": "P6 Knob 10",
+     "widget": "knob"
+    },
+    {
+     "param": "P6 Knob 11",
+     "widget": "knob"
+    },
+    {
+     "param": "P6 Knob 12",
+     "widget": "knob"
+    }
+   ]
+  }
+ ],
+ "style": {
+  "background": "ff0a0614",
+  "text": "fff2e9ff",
+  "muted": "ff8a7aa8"
+ }
+}

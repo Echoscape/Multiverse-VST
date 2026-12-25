@@ -1,0 +1,45 @@
+{
+  "name": "Altiverse",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EAlv",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/altiverse-arm32.so",
+  "file64": "VST/altiverse-arm64.so",
+  "description": "Altiverse: the Multiverse pedalboard for MPC standalone. Six pedal slots, 834 effects, factory patches, Zoom patch and effect import, on a code-drawn neon pedalboard skin.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT",
+  "knobs": [
+    {
+      "parameter": 0,
+      "label": "Patch"
+    },
+    {
+      "parameter": 7,
+      "label": "Knob 1"
+    },
+    {
+      "parameter": 3,
+      "label": "Output"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Pedal"
+    },
+    {
+      "parameter": 6,
+      "label": "Effect"
+    },
+    {
+      "parameter": 8,
+      "label": "Knob 2"
+    }
+  ]
+}

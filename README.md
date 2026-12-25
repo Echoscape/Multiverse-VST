@@ -5,6 +5,9 @@ Six pedal slots, each with a pixel LCD screen and footswitch, up to nine knobs p
 **477 Zoom effects** read from the MS-50G, MS-60B, MS-70CDR, G1on/G1Xon, B1on/B1Xon, Four/n-series and
 community ZDL packs.
 
+
+> **Altiverse**: the same chain as an MPC-SDK plugin with a code-drawn neon pedalboard skin, as a fallback in case Multiverse's skin doesn't load on the MPC. Source, previews and release zips are in [`altiverse/`](altiverse/).
+
 ## How it uses your Zoom files
 
 Zoom's `.ZDL` effects are machine code for the pedal's TI C6000 DSP chip. The MPC runs ARM Linux, so that
